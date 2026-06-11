@@ -1,23 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
-  <title id="title">The Overthinker Tool Lab relief badge</title>
-  <desc id="desc">A warm nostalgic badge with a sunset, open can, tools, and the words The Overthinker Tool Lab.</desc>
-  <rect width="900" height="900" fill="#17313b"/>
-  <circle cx="450" cy="450" r="350" fill="#fff2d8"/>
-  <circle cx="450" cy="450" r="316" fill="#f6b85b"/>
-  <circle cx="450" cy="450" r="278" fill="#fff2d8"/>
-  <path d="M190 505c72-90 158-135 258-135 91 0 171 34 240 101 17 16 30 32 39 49H190z" fill="#e86f51"/>
-  <path d="M190 520h537c-25 53-69 95-132 126-47 23-101 35-162 35-102 0-183-54-243-161z" fill="#264653"/>
-  <circle cx="450" cy="354" r="84" fill="#ffe08a"/>
-  <path d="M342 548h216l-22 124H364l-22-124z" fill="#7cc7a5"/>
-  <path d="M324 526h252c13 0 24 11 24 24v3c0 13-11 24-24 24H324c-13 0-24-11-24-24v-3c0-13 11-24 24-24z" fill="#fff2d8" stroke="#17313b" stroke-width="12"/>
-  <path d="M386 526c10-36 31-60 64-73 33 13 54 37 64 73H386z" fill="#f6b85b" stroke="#17313b" stroke-width="12" stroke-linejoin="round"/>
-  <path d="M408 617h84M421 650h58" stroke="#17313b" stroke-width="14" stroke-linecap="round"/>
-  <path d="M271 413l77 77M348 413l-77 77" stroke="#17313b" stroke-width="17" stroke-linecap="round"/>
-  <path d="M552 474l88-88M613 372l41 41" stroke="#17313b" stroke-width="18" stroke-linecap="round"/>
-  <path d="M246 706c60 43 128 64 204 64s144-21 204-64" fill="none" stroke="#17313b" stroke-width="16" stroke-linecap="round"/>
-  <rect x="216" y="91" width="468" height="78" rx="18" fill="#17313b"/>
-  <text x="450" y="143" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="800" fill="#fff2d8" letter-spacing="1">THE OVERTHINKER</text>
-  <rect x="292" y="728" width="316" height="67" rx="17" fill="#17313b"/>
+  <title id="title">The Overthinker Tool Lab sunset player badge</title>
+  <desc id="desc">A nostalgic sunset badge with a portable CD player, headphones, and a simple hopeful tool lab message.</desc>
+  <rect width="900" height="900" fill="#142d36"/>
+  <circle cx="450" cy="450" r="356" fill="#fff2d8"/>
+  <circle cx="450" cy="450" r="320" fill="#f4b75f"/>
+  <circle cx="450" cy="450" r="282" fill="#fff2d8"/>
+  <path d="M186 512c73-91 161-137 264-137s191 46 264 137H186z" fill="#e66c55"/>
+  <path d="M186 512h528c-27 58-73 103-138 135-39 19-81 31-126 35-45-4-87-16-126-35-65-32-111-77-138-135z" fill="#264b56"/>
+  <circle cx="450" cy="356" r="82" fill="#ffe08a"/>
+  <circle cx="450" cy="542" r="124" fill="#f8f1de" stroke="#142d36" stroke-width="18"/>
+  <circle cx="450" cy="542" r="56" fill="#f4b75f" stroke="#142d36" stroke-width="12"/>
+  <circle cx="450" cy="542" r="16" fill="#142d36"/>
+  <path d="M334 404c0-62 51-112 116-112s116 50 116 112" fill="none" stroke="#142d36" stroke-width="22" stroke-linecap="round"/>
+  <rect x="278" y="397" width="60" height="118" rx="28" fill="#7fc9a8" stroke="#142d36" stroke-width="14"/>
+  <rect x="562" y="397" width="60" height="118" rx="28" fill="#7fc9a8" stroke="#142d36" stroke-width="14"/>
+  <path d="M293 612c50 57 102 86 157 86s107-29 157-86" fill="none" stroke="#142d36" stroke-width="16" stroke-linecap="round"/>
+  <path d="M370 542h160M450 462v160" stroke="#fff2d8" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <rect x="168" y="86" width="564" height="82" rx="22" fill="#142d36"/>
+  <text x="450" y="141" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="800" fill="#fff2d8" letter-spacing="1">THE OVERTHINKER</text>
+  <rect x="292" y="728" width="316" height="67" rx="17" fill="#142d36"/>
   <text x="450" y="773" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="800" fill="#fff2d8" letter-spacing="2">TOOL LAB</text>
-  <text x="450" y="838" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="800" fill="#fff2d8">DOPE TOOLS | REAL CHANCES</text>
+  <text x="450" y="838" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="800" fill="#fff2d8">SIMPLE DAYS | REAL CHANCES</text>
 </svg>

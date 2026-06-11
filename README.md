@@ -8,7 +8,7 @@ I am learning coding, security, OSINT, privacy, GitHub, documents, and local too
 
 That can get messy fast, so I am building **The Overthinker Tool Lab** as my way to slow things down, organize the ideas, and turn them into tools that actually do one job well.
 
-I want the work to feel like a friend telling you the truth because they want what is best for you. I did not always get the clean starting point, so I am trying to build one that gives people a better shot.
+I want the work to feel like a friend giving you a cleaner starting point. I did not always get that, so I am trying to build one that gives people a better shot.
 
 ## What I Am Building
 
@@ -40,4 +40,4 @@ https://github.com/Romeo9797/the-overthinker-tool-foundation
 
 I want the tools to feel useful, understandable, and a little different.
 
-Not everything has to be boring to be serious. If a repo can guide someone like a game map, give them a breather, and still protect their privacy, that is the lane I want to build in.
+Not everything has to be boring to be serious. If a repo can feel like old headphones, a sunset drive, and a game map while still protecting privacy, that is the lane I want to build in.

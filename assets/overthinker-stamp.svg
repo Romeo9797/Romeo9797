@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
-  <title id="title">The Overthinker stamp logo</title>
-  <desc id="desc">A dark field-guide style stamp with an eye, compass marks, and the words The Overthinker Tool Lab.</desc>
-  <rect width="900" height="900" fill="#101820"/>
-  <circle cx="450" cy="450" r="344" fill="#f4efe3"/>
-  <circle cx="450" cy="450" r="315" fill="none" stroke="#101820" stroke-width="18"/>
-  <circle cx="450" cy="450" r="274" fill="#1d2b34"/>
-  <path d="M205 450c58-102 141-153 245-153s187 51 245 153c-58 102-141 153-245 153s-187-51-245-153z" fill="#f4efe3"/>
-  <circle cx="450" cy="450" r="89" fill="#7ec8aa"/>
-  <circle cx="450" cy="450" r="42" fill="#101820"/>
-  <circle cx="480" cy="417" r="15" fill="#f4efe3"/>
-  <path d="M450 207l28 67h-56l28-67zM450 693l-28-67h56l-28 67zM207 450l67-28v56l-67-28zM693 450l-67 28v-56l67 28z" fill="#f0b45b"/>
-  <path d="M309 309l61 28-33 33-28-61zM591 309l-28 61-33-33 61-28zM309 591l28-61 33 33-61 28zM591 591l-61-28 33-33 28 61z" fill="#d9534f"/>
-  <text x="450" y="140" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="44" font-weight="800" fill="#101820" letter-spacing="3">THE OVERTHINKER</text>
-  <text x="450" y="787" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="35" font-weight="800" fill="#101820" letter-spacing="4">TOOL LAB</text>
-  <text x="450" y="842" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="23" font-weight="700" fill="#101820">OFFLINE FIRST | PRIVACY FIRST | BUILD SLOW, BUILD REAL</text>
+  <title id="title">The Overthinker Tool Lab relief badge</title>
+  <desc id="desc">A warm nostalgic badge with a sunset, open can, tools, and the words The Overthinker Tool Lab.</desc>
+  <rect width="900" height="900" fill="#17313b"/>
+  <circle cx="450" cy="450" r="350" fill="#fff2d8"/>
+  <circle cx="450" cy="450" r="316" fill="#f6b85b"/>
+  <circle cx="450" cy="450" r="278" fill="#fff2d8"/>
+  <path d="M190 505c72-90 158-135 258-135 91 0 171 34 240 101 17 16 30 32 39 49H190z" fill="#e86f51"/>
+  <path d="M190 520h537c-25 53-69 95-132 126-47 23-101 35-162 35-102 0-183-54-243-161z" fill="#264653"/>
+  <circle cx="450" cy="354" r="84" fill="#ffe08a"/>
+  <path d="M342 548h216l-22 124H364l-22-124z" fill="#7cc7a5"/>
+  <path d="M324 526h252c13 0 24 11 24 24v3c0 13-11 24-24 24H324c-13 0-24-11-24-24v-3c0-13 11-24 24-24z" fill="#fff2d8" stroke="#17313b" stroke-width="12"/>
+  <path d="M386 526c10-36 31-60 64-73 33 13 54 37 64 73H386z" fill="#f6b85b" stroke="#17313b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M408 617h84M421 650h58" stroke="#17313b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M271 413l77 77M348 413l-77 77" stroke="#17313b" stroke-width="17" stroke-linecap="round"/>
+  <path d="M552 474l88-88M613 372l41 41" stroke="#17313b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M246 706c60 43 128 64 204 64s144-21 204-64" fill="none" stroke="#17313b" stroke-width="16" stroke-linecap="round"/>
+  <rect x="216" y="91" width="468" height="78" rx="18" fill="#17313b"/>
+  <text x="450" y="143" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="800" fill="#fff2d8" letter-spacing="1">THE OVERTHINKER</text>
+  <rect x="292" y="728" width="316" height="67" rx="17" fill="#17313b"/>
+  <text x="450" y="773" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="800" fill="#fff2d8" letter-spacing="2">TOOL LAB</text>
+  <text x="450" y="838" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="800" fill="#fff2d8">DOPE TOOLS | REAL CHANCES</text>
 </svg>

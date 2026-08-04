@@ -1,0 +1,22 @@
+# udev rules for usb-monitor.sh
+#
+# Fires on any USB device attaching or detaching directly from a USB
+# port - not just storage. BadUSB / "Rubber Ducky" style devices
+# enumerate as a keyboard (HID), not storage, so limiting this to
+# storage-only events would miss exactly the unlikely case we care
+# about.
+#
+# udev's RUN+= key executes the given program directly (no shell, no
+# PATH search), so every path below is written out in full. We hand
+# the actual work to systemd-run --no-block so a slow log write never
+# stalls the udev event queue.
+
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", RUN+="/usr/bin/systemd-run --no-block --collect --property=Description=usb-monitor-add /usr/local/bin/usb-monitor.sh add usb_device %p"
+
+ACTION=="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", RUN+="/usr/bin/systemd-run --no-block --collect --property=Description=usb-monitor-remove /usr/local/bin/usb-monitor.sh remove usb_device %p"
+
+# Storage partitions and whole-disk devices, so filesystem details
+# (label, type) get captured once the kernel creates the block device.
+ACTION=="add", SUBSYSTEM=="block", ENV{DEVTYPE}=="partition", ENV{ID_BUS}=="usb", RUN+="/usr/bin/systemd-run --no-block --collect --property=Description=usb-monitor-part /usr/local/bin/usb-monitor.sh add block_partition %p"
+
+ACTION=="add", SUBSYSTEM=="block", ENV{DEVTYPE}=="disk", ENV{ID_BUS}=="usb", RUN+="/usr/bin/systemd-run --no-block --collect --property=Description=usb-monitor-disk /usr/local/bin/usb-monitor.sh add block_disk %p"
